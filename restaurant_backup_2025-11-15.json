@@ -1,0 +1,1099 @@
+{
+  "recipes": [
+    {
+      "id": 14,
+      "name": "Americano",
+      "category": "Coffee",
+      "price": 90,
+      "basePortions": 1,
+      "prepTime": 5,
+      "cookTime": 5,
+      "difficulty": "easy",
+      "tags": [],
+      "allergens": [],
+      "ingredients": [
+        {
+          "name": "Arabica beans",
+          "quantity": "0.01",
+          "unit": "kg",
+          "notes": null
+        },
+        {
+          "name": "Water",
+          "quantity": ".2",
+          "unit": "liter",
+          "notes": null
+        }
+      ],
+      "instructions": "1. Brew coffee with hot water. \n2. Serve hot.",
+      "notes": "",
+      "image": "",
+      "isActive": true,
+      "is_active": true,
+      "createdAt": "2025-11-15T01:08:22.000000Z",
+      "updatedAt": "2025-11-15T01:08:22.000000Z"
+    },
+    {
+      "id": 17,
+      "name": "Blueberry",
+      "category": "Soda Refreshers",
+      "price": 100,
+      "basePortions": 1,
+      "prepTime": 2,
+      "cookTime": 10,
+      "difficulty": "easy",
+      "tags": [],
+      "allergens": [],
+      "ingredients": [
+        {
+          "name": "Blueberry",
+          "quantity": "0.02",
+          "unit": "litter",
+          "notes": null
+        },
+        {
+          "name": "Carbonated Water",
+          "quantity": "0.2",
+          "unit": "liter",
+          "notes": null
+        },
+        {
+          "name": "Ice",
+          "quantity": "0.05",
+          "unit": "kg",
+          "notes": null
+        }
+      ],
+      "instructions": "1. Mix syrup with carbonated water over ice. \n2. Serve cold.",
+      "notes": "",
+      "image": "",
+      "isActive": true,
+      "is_active": true,
+      "createdAt": "2025-11-15T01:13:22.000000Z",
+      "updatedAt": "2025-11-15T01:13:22.000000Z"
+    },
+    {
+      "id": 16,
+      "name": "Blueberry Milk",
+      "category": "Dairy Drinks",
+      "price": 150,
+      "basePortions": 1,
+      "prepTime": 2,
+      "cookTime": 5,
+      "difficulty": "easy",
+      "tags": [],
+      "allergens": [],
+      "ingredients": [
+        {
+          "name": "Milk",
+          "quantity": ".2",
+          "unit": "liter",
+          "notes": null
+        },
+        {
+          "name": "Blueberry",
+          "quantity": "0.02",
+          "unit": "kg",
+          "notes": null
+        },
+        {
+          "name": "Sugar",
+          "quantity": "5",
+          "unit": "g",
+          "notes": null
+        }
+      ],
+      "instructions": "1. Mix milk with syrup and sugar. \n2. Serve cold.",
+      "notes": "",
+      "image": "",
+      "isActive": true,
+      "is_active": true,
+      "createdAt": "2025-11-15T01:12:03.000000Z",
+      "updatedAt": "2025-11-15T01:12:03.000000Z"
+    },
+    {
+      "id": 9,
+      "name": "Carbonarra",
+      "category": "Pasta & Noodles",
+      "price": 130,
+      "basePortions": 1,
+      "prepTime": 10,
+      "cookTime": 15,
+      "difficulty": "medium",
+      "tags": [],
+      "allergens": [],
+      "ingredients": [
+        {
+          "name": "Spaghetti",
+          "quantity": "0.1",
+          "unit": "kg",
+          "notes": null
+        },
+        {
+          "name": "Bacon",
+          "quantity": "0.05",
+          "unit": "kg",
+          "notes": null
+        },
+        {
+          "name": "Cream",
+          "quantity": "0.05",
+          "unit": "liter",
+          "notes": null
+        },
+        {
+          "name": "Cheese",
+          "quantity": "5",
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "name": "Garlic",
+          "quantity": "5",
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "name": "Salt",
+          "quantity": "2",
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "name": "Pepper",
+          "quantity": "1",
+          "unit": "g",
+          "notes": null
+        }
+      ],
+      "instructions": "1. Boil pasta until al dente.\n2. Sauté garlic and bacon in pan.\n3. Add cream, cheese, salt, and pepper.\n4. Mix pasta into sauce and serve.",
+      "notes": "",
+      "image": "",
+      "isActive": true,
+      "is_active": true,
+      "createdAt": "2025-11-15T00:51:56.000000Z",
+      "updatedAt": "2025-11-15T00:51:56.000000Z"
+    },
+    {
+      "id": 13,
+      "name": "Fried Chicken Finger",
+      "category": "Finger Food",
+      "price": 90,
+      "basePortions": 1,
+      "prepTime": 5,
+      "cookTime": 15,
+      "difficulty": "medium",
+      "tags": [],
+      "allergens": [],
+      "ingredients": [
+        {
+          "name": "Chicken fillet",
+          "quantity": "0.12",
+          "unit": "kg",
+          "notes": null
+        },
+        {
+          "name": "Flour",
+          "quantity": "0.03",
+          "unit": "kg",
+          "notes": null
+        },
+        {
+          "name": "Egg",
+          "quantity": "1",
+          "unit": "pcs",
+          "notes": null
+        },
+        {
+          "name": "Oil",
+          "quantity": "20",
+          "unit": "ml",
+          "notes": null
+        },
+        {
+          "name": "Salt",
+          "quantity": "2",
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "name": "Pepper",
+          "quantity": "1",
+          "unit": "g",
+          "notes": null
+        }
+      ],
+      "instructions": "1. Coat chicken in flour and egg. \n2. Deep-fry until golden. \n3. Serve hot.",
+      "notes": "",
+      "image": "",
+      "isActive": true,
+      "is_active": true,
+      "createdAt": "2025-11-15T01:06:54.000000Z",
+      "updatedAt": "2025-11-15T01:06:54.000000Z"
+    },
+    {
+      "id": 7,
+      "name": "Fried Rice",
+      "category": "Extras",
+      "price": 50,
+      "basePortions": 1,
+      "prepTime": 2,
+      "cookTime": 7,
+      "difficulty": "easy",
+      "tags": [
+        "vegetarian"
+      ],
+      "allergens": [],
+      "ingredients": [
+        {
+          "name": "Rice",
+          "quantity": "0.15",
+          "unit": "kg",
+          "notes": null
+        },
+        {
+          "name": "Oil",
+          "quantity": "0.01",
+          "unit": "liter",
+          "notes": null
+        },
+        {
+          "name": "Garlic",
+          "quantity": "5",
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "name": "Onion",
+          "quantity": "20",
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "name": "Salt",
+          "quantity": "2",
+          "unit": "g",
+          "notes": null
+        }
+      ],
+      "instructions": "1. Heat oil in a pan over medium heat.\n2. Sauté garlic and onion until fragrant.\n3. Add diced carrot and cook 2–3 minutes.\n4. Add cooked rice, mix thoroughly, and stir-fry.\n5. Season with salt, pepper, and soy sauce.\n6. Add chopped spring onion at the end and mix well.\n7. Serve hot.",
+      "notes": "",
+      "image": "",
+      "isActive": true,
+      "is_active": true,
+      "createdAt": "2025-11-15T00:44:42.000000Z",
+      "updatedAt": "2025-11-15T00:44:42.000000Z"
+    },
+    {
+      "id": 12,
+      "name": "Ham & Cheese Sandwich",
+      "category": "Burger & Sandwiches",
+      "price": 80,
+      "basePortions": 1,
+      "prepTime": 3,
+      "cookTime": 10,
+      "difficulty": "easy",
+      "tags": [],
+      "allergens": [],
+      "ingredients": [
+        {
+          "name": "Ham",
+          "quantity": "0.05",
+          "unit": "kg",
+          "notes": null
+        },
+        {
+          "name": "Cheese",
+          "quantity": "0.03",
+          "unit": "kg",
+          "notes": null
+        },
+        {
+          "name": "Butter",
+          "quantity": "5",
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "name": "Lettuce",
+          "quantity": "0.01",
+          "unit": "kg",
+          "notes": null
+        },
+        {
+          "name": "Bread",
+          "quantity": "2",
+          "unit": "pcs",
+          "notes": null
+        }
+      ],
+      "instructions": "1. Spread butter on bread. \n2. Layer ham, cheese, lettuce. \n3. Toast if desired. Serve.",
+      "notes": "",
+      "image": "",
+      "isActive": true,
+      "is_active": true,
+      "createdAt": "2025-11-15T01:03:38.000000Z",
+      "updatedAt": "2025-11-15T01:03:38.000000Z"
+    },
+    {
+      "id": 8,
+      "name": "Hotsilog",
+      "category": "Silog",
+      "price": 95,
+      "basePortions": 1,
+      "prepTime": 5,
+      "cookTime": 5,
+      "difficulty": "easy",
+      "tags": [
+        "breakfast"
+      ],
+      "allergens": [],
+      "ingredients": [
+        {
+          "name": "Longganisa",
+          "quantity": "0.01",
+          "unit": "kg",
+          "notes": null
+        },
+        {
+          "name": "Egg",
+          "quantity": "1",
+          "unit": "pcs",
+          "notes": null
+        },
+        {
+          "name": "Rice",
+          "quantity": "0.15",
+          "unit": "kg",
+          "notes": null
+        },
+        {
+          "name": "Oil",
+          "quantity": "5",
+          "unit": "ml",
+          "notes": null
+        }
+      ],
+      "instructions": "1. Pan-fry longganisa until cooked.\n2. Fry egg sunny side up.\n3. Serve with steamed rice.",
+      "notes": "Add vinegar or ketchup as dip.",
+      "image": "",
+      "isActive": true,
+      "is_active": true,
+      "createdAt": "2025-11-15T00:48:49.000000Z",
+      "updatedAt": "2025-11-15T00:48:49.000000Z"
+    },
+    {
+      "id": 15,
+      "name": "Java Chip Frappe",
+      "category": "Frappe",
+      "price": 150,
+      "basePortions": 1,
+      "prepTime": 5,
+      "cookTime": 5,
+      "difficulty": "easy",
+      "tags": [],
+      "allergens": [],
+      "ingredients": [
+        {
+          "name": "Arabica beans",
+          "quantity": "0.01",
+          "unit": "kg",
+          "notes": null
+        },
+        {
+          "name": "Milk",
+          "quantity": "0.01",
+          "unit": "liter",
+          "notes": null
+        },
+        {
+          "name": "Ice",
+          "quantity": "0.01",
+          "unit": "kg",
+          "notes": null
+        },
+        {
+          "name": "Chocolate sauce",
+          "quantity": "0.01",
+          "unit": "liter",
+          "notes": null
+        },
+        {
+          "name": "Chocolate chips",
+          "quantity": "0.01",
+          "unit": "kg",
+          "notes": null
+        },
+        {
+          "name": "Sugar",
+          "quantity": "5",
+          "unit": "g",
+          "notes": null
+        }
+      ],
+      "instructions": "1. Blend coffee, milk, ice, chocolate sauce, chocolate chips. \n2. Serve cold.",
+      "notes": "",
+      "image": "",
+      "isActive": true,
+      "is_active": true,
+      "createdAt": "2025-11-15T01:10:07.000000Z",
+      "updatedAt": "2025-11-15T01:10:07.000000Z"
+    },
+    {
+      "id": 11,
+      "name": "Lomi",
+      "category": "Lomi",
+      "price": 120,
+      "basePortions": 1,
+      "prepTime": 10,
+      "cookTime": 10,
+      "difficulty": "medium",
+      "tags": [],
+      "allergens": [],
+      "ingredients": [
+        {
+          "name": "Lomi noodles",
+          "quantity": "0.08",
+          "unit": "kg",
+          "notes": null
+        },
+        {
+          "name": "Pork belly",
+          "quantity": "0.05",
+          "unit": "kg",
+          "notes": null
+        },
+        {
+          "name": "Shrimp",
+          "quantity": "0.05",
+          "unit": "kg",
+          "notes": null
+        },
+        {
+          "name": "Egg",
+          "quantity": "1",
+          "unit": "pcs",
+          "notes": null
+        },
+        {
+          "name": "Onion",
+          "quantity": "20",
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "name": "Cabbage",
+          "quantity": "0.02",
+          "unit": "kg",
+          "notes": null
+        },
+        {
+          "name": "Oil",
+          "quantity": "0.01",
+          "unit": "liter",
+          "notes": null
+        },
+        {
+          "name": "Salt",
+          "quantity": "2",
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "name": "Pepper",
+          "quantity": "1",
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "name": "Fish sauce",
+          "quantity": "5",
+          "unit": "ml",
+          "notes": null
+        }
+      ],
+      "instructions": "1. Sauté onion, pork, shrimp. \n2. Add water and boil. \n3. Add lomi noodles, cabbage. \n4. Crack egg and stir. \n5. Season and serve hot.",
+      "notes": "",
+      "image": "",
+      "isActive": true,
+      "is_active": true,
+      "createdAt": "2025-11-15T01:00:40.000000Z",
+      "updatedAt": "2025-11-15T01:00:40.000000Z"
+    },
+    {
+      "id": 18,
+      "name": "Matcha Latte",
+      "category": "Matcha Series",
+      "price": 145,
+      "basePortions": 1,
+      "prepTime": 5,
+      "cookTime": 3,
+      "difficulty": "easy",
+      "tags": [],
+      "allergens": [],
+      "ingredients": [
+        {
+          "name": "Matcha",
+          "quantity": "100",
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "name": "Milk",
+          "quantity": "0.1",
+          "unit": "kg",
+          "notes": null
+        },
+        {
+          "name": null,
+          "quantity": 0,
+          "unit": null,
+          "notes": null
+        }
+      ],
+      "instructions": "1. Mix Matcha and Milk\n2. Serve cold",
+      "notes": "",
+      "image": "",
+      "isActive": true,
+      "is_active": true,
+      "createdAt": "2025-11-15T01:14:25.000000Z",
+      "updatedAt": "2025-11-15T01:14:25.000000Z"
+    },
+    {
+      "id": 10,
+      "name": "Pancakes Original Maple",
+      "category": "Pancakes",
+      "price": 95,
+      "basePortions": 1,
+      "prepTime": 5,
+      "cookTime": 10,
+      "difficulty": "easy",
+      "tags": [],
+      "allergens": [],
+      "ingredients": [
+        {
+          "name": "Egg",
+          "quantity": "1",
+          "unit": "pcs",
+          "notes": null
+        },
+        {
+          "name": "Milk",
+          "quantity": "0.05",
+          "unit": "liter",
+          "notes": null
+        },
+        {
+          "name": "Butter",
+          "quantity": "0.01",
+          "unit": "kg",
+          "notes": null
+        },
+        {
+          "name": "Maple Syrup",
+          "quantity": "0.01",
+          "unit": "liter",
+          "notes": null
+        },
+        {
+          "name": "Sugar",
+          "quantity": "5",
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "name": "Baking Powder",
+          "quantity": "2",
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "name": "Flour",
+          "quantity": "0.05",
+          "unit": "kg",
+          "notes": null
+        }
+      ],
+      "instructions": "1. Mix flour, baking powder, sugar. \n2. Whisk in milk, egg, melted butter. \n3. Cook on hot pan until golden. \n4. Serve with maple syrup.",
+      "notes": "",
+      "image": "",
+      "isActive": true,
+      "is_active": true,
+      "createdAt": "2025-11-15T00:56:06.000000Z",
+      "updatedAt": "2025-11-15T00:56:06.000000Z"
+    },
+    {
+      "id": 6,
+      "name": "Pork Sinigang",
+      "category": "Short Order",
+      "price": 120,
+      "basePortions": 1,
+      "prepTime": 10,
+      "cookTime": 20,
+      "difficulty": "medium",
+      "tags": [
+        "Comfort Food"
+      ],
+      "allergens": [],
+      "ingredients": [
+        {
+          "name": "Pork belly",
+          "quantity": "0.15",
+          "unit": "kg",
+          "notes": null
+        },
+        {
+          "name": "Water",
+          "quantity": "0.2",
+          "unit": "liter",
+          "notes": null
+        },
+        {
+          "name": "Tomato",
+          "quantity": "0.05",
+          "unit": "kg",
+          "notes": null
+        },
+        {
+          "name": "Onion",
+          "quantity": "25",
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "name": "Tamarind paste",
+          "quantity": "100",
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "name": "KangKong",
+          "quantity": "1",
+          "unit": "brunch",
+          "notes": null
+        },
+        {
+          "name": "Fish sauce",
+          "quantity": "5",
+          "unit": "ml",
+          "notes": null
+        },
+        {
+          "name": "Salt",
+          "quantity": "2",
+          "unit": "g",
+          "notes": null
+        }
+      ],
+      "instructions": "1. Boil water with onion and tomato for 5 minutes.\n2. Add pork belly, simmer 20 minutes until tender.\n3. Mix in tamarind paste and fish sauce; adjust taste.\n4. Add water spinach, cook 2 minutes.\n5. Serve hot.",
+      "notes": "Serve hot, best with steamed rice.",
+      "image": "",
+      "isActive": true,
+      "is_active": true,
+      "createdAt": "2025-11-15T00:38:22.000000Z",
+      "updatedAt": "2025-11-15T00:38:22.000000Z"
+    },
+    {
+      "id": 19,
+      "name": "Rice",
+      "category": "Add-Ons",
+      "price": 25,
+      "basePortions": 1,
+      "prepTime": 2,
+      "cookTime": 5,
+      "difficulty": "easy",
+      "tags": [],
+      "allergens": [],
+      "ingredients": [
+        {
+          "name": "Rice",
+          "quantity": "0.25",
+          "unit": "kg",
+          "notes": null
+        },
+        {
+          "name": "Water",
+          "quantity": "0.2",
+          "unit": "liter",
+          "notes": null
+        }
+      ],
+      "instructions": "1. Cook rice\n2. Serve hot",
+      "notes": "",
+      "image": "",
+      "isActive": true,
+      "is_active": true,
+      "createdAt": "2025-11-15T01:17:52.000000Z",
+      "updatedAt": "2025-11-15T01:17:52.000000Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "status": "completed",
+      "type": "dine-in",
+      "tableNumber": 2,
+      "timestamp": 1763162713000,
+      "subtotal": 29.98,
+      "tax": 3,
+      "total": 32.98,
+      "deliveryFee": 0,
+      "items": [],
+      "urgent": false,
+      "urgentTime": null,
+      "assignedChef": null,
+      "assignedStation": null,
+      "assignedTime": null,
+      "notes": [],
+      "completedTime": null
+    }
+  ],
+  "tables": [
+    {
+      "id": 1,
+      "number": 1,
+      "capacity": 4,
+      "status": "available",
+      "location": "Window",
+      "notes": "Great view of the street",
+      "customer_name": null,
+      "customer_phone": null,
+      "reservation_time": null,
+      "created_at": "2025-11-14T22:29:04.000000Z",
+      "updated_at": "2025-11-14T22:29:04.000000Z"
+    },
+    {
+      "id": 2,
+      "number": 2,
+      "capacity": 4,
+      "status": "available",
+      "location": "Window",
+      "notes": "Great view of the street",
+      "customer_name": null,
+      "customer_phone": null,
+      "reservation_time": null,
+      "created_at": "2025-11-14T22:29:04.000000Z",
+      "updated_at": "2025-11-15T01:18:34.000000Z"
+    },
+    {
+      "id": 3,
+      "number": 3,
+      "capacity": 6,
+      "status": "available",
+      "location": "Center",
+      "notes": "Large table for groups",
+      "customer_name": null,
+      "customer_phone": null,
+      "reservation_time": null,
+      "created_at": "2025-11-14T22:29:05.000000Z",
+      "updated_at": "2025-11-14T22:29:05.000000Z"
+    },
+    {
+      "id": 4,
+      "number": 4,
+      "capacity": 2,
+      "status": "available",
+      "location": "Bar",
+      "notes": "Intimate seating",
+      "customer_name": null,
+      "customer_phone": null,
+      "reservation_time": null,
+      "created_at": "2025-11-14T22:29:05.000000Z",
+      "updated_at": "2025-11-14T22:29:05.000000Z"
+    },
+    {
+      "id": 5,
+      "number": 5,
+      "capacity": 2,
+      "status": "available",
+      "location": "Bar",
+      "notes": "Intimate seating",
+      "customer_name": null,
+      "customer_phone": null,
+      "reservation_time": null,
+      "created_at": "2025-11-14T22:29:05.000000Z",
+      "updated_at": "2025-11-14T22:29:05.000000Z"
+    },
+    {
+      "id": 6,
+      "number": 6,
+      "capacity": 8,
+      "status": "available",
+      "location": "Back",
+      "notes": "Private area for large groups",
+      "customer_name": null,
+      "customer_phone": null,
+      "reservation_time": null,
+      "created_at": "2025-11-14T22:29:05.000000Z",
+      "updated_at": "2025-11-14T22:29:05.000000Z"
+    },
+    {
+      "id": 7,
+      "number": 7,
+      "capacity": 4,
+      "status": "available",
+      "location": "Patio",
+      "notes": "Outdoor seating",
+      "customer_name": null,
+      "customer_phone": null,
+      "reservation_time": null,
+      "created_at": "2025-11-14T22:29:05.000000Z",
+      "updated_at": "2025-11-14T22:29:05.000000Z"
+    },
+    {
+      "id": 8,
+      "number": 8,
+      "capacity": 4,
+      "status": "available",
+      "location": "Patio",
+      "notes": "Outdoor seating",
+      "customer_name": null,
+      "customer_phone": null,
+      "reservation_time": null,
+      "created_at": "2025-11-14T22:29:05.000000Z",
+      "updated_at": "2025-11-14T22:29:05.000000Z"
+    }
+  ],
+  "settings": [
+    {
+      "id": 2,
+      "key": "address",
+      "value": "123 Main Street, City, State 12345",
+      "type": "string",
+      "description": "Restaurant address",
+      "created_at": "2025-11-14T22:29:02.000000Z",
+      "updated_at": "2025-11-14T22:29:02.000000Z"
+    },
+    {
+      "id": 12,
+      "key": "auto_print",
+      "value": "false",
+      "type": "boolean",
+      "description": "Auto print receipts",
+      "created_at": "2025-11-14T22:29:03.000000Z",
+      "updated_at": "2025-11-14T22:29:03.000000Z"
+    },
+    {
+      "id": 8,
+      "key": "currency",
+      "value": "PHP",
+      "type": "string",
+      "description": "Currency code",
+      "created_at": "2025-11-14T22:29:03.000000Z",
+      "updated_at": "2025-11-14T22:29:03.000000Z"
+    },
+    {
+      "id": 7,
+      "key": "delivery_fee",
+      "value": "5.00",
+      "type": "number",
+      "description": "Delivery fee amount",
+      "created_at": "2025-11-14T22:29:03.000000Z",
+      "updated_at": "2025-11-14T22:29:03.000000Z"
+    },
+    {
+      "id": 4,
+      "key": "email",
+      "value": "info@restaurant.com",
+      "type": "string",
+      "description": "Restaurant email address",
+      "created_at": "2025-11-14T22:29:03.000000Z",
+      "updated_at": "2025-11-14T22:29:03.000000Z"
+    },
+    {
+      "id": 14,
+      "key": "font_size",
+      "value": "12",
+      "type": "number",
+      "description": "Receipt font size",
+      "created_at": "2025-11-14T22:29:03.000000Z",
+      "updated_at": "2025-11-14T22:29:03.000000Z"
+    },
+    {
+      "id": 3,
+      "key": "phone",
+      "value": "+1 (555) 123-4567",
+      "type": "string",
+      "description": "Restaurant phone number",
+      "created_at": "2025-11-14T22:29:02.000000Z",
+      "updated_at": "2025-11-14T22:29:02.000000Z"
+    },
+    {
+      "id": 11,
+      "key": "print_footer",
+      "value": "true",
+      "type": "boolean",
+      "description": "Print footer on receipts",
+      "created_at": "2025-11-14T22:29:03.000000Z",
+      "updated_at": "2025-11-14T22:29:03.000000Z"
+    },
+    {
+      "id": 10,
+      "key": "print_header",
+      "value": "true",
+      "type": "boolean",
+      "description": "Print restaurant header on receipts",
+      "created_at": "2025-11-14T22:29:03.000000Z",
+      "updated_at": "2025-11-14T22:29:03.000000Z"
+    },
+    {
+      "id": 9,
+      "key": "receipt_footer",
+      "value": "Thank you for dining with us!",
+      "type": "string",
+      "description": "Receipt footer message",
+      "created_at": "2025-11-14T22:29:03.000000Z",
+      "updated_at": "2025-11-14T22:29:03.000000Z"
+    },
+    {
+      "id": 13,
+      "key": "receipt_width",
+      "value": "80",
+      "type": "number",
+      "description": "Receipt width in mm",
+      "created_at": "2025-11-14T22:29:03.000000Z",
+      "updated_at": "2025-11-14T22:29:03.000000Z"
+    },
+    {
+      "id": 1,
+      "key": "restaurant_name",
+      "value": "Restaurant Manager",
+      "type": "string",
+      "description": "Restaurant name for receipts and branding",
+      "created_at": "2025-11-14T22:29:02.000000Z",
+      "updated_at": "2025-11-14T22:29:02.000000Z"
+    },
+    {
+      "id": 6,
+      "key": "tax_rate",
+      "value": "10",
+      "type": "number",
+      "description": "Tax rate percentage",
+      "created_at": "2025-11-14T22:29:03.000000Z",
+      "updated_at": "2025-11-14T22:29:03.000000Z"
+    },
+    {
+      "id": 5,
+      "key": "website",
+      "value": "www.restaurant.com",
+      "type": "string",
+      "description": "Restaurant website",
+      "created_at": "2025-11-14T22:29:03.000000Z",
+      "updated_at": "2025-11-14T22:29:03.000000Z"
+    }
+  ],
+  "chefs": [
+    {
+      "id": 1,
+      "name": "Chef Anna",
+      "specialty": "Italian Cuisine",
+      "is_active": true,
+      "created_at": "2025-11-14T22:29:05.000000Z",
+      "updated_at": "2025-11-14T22:29:05.000000Z"
+    },
+    {
+      "id": 2,
+      "name": "Chef Ben",
+      "specialty": "Grill & BBQ",
+      "is_active": true,
+      "created_at": "2025-11-14T22:29:05.000000Z",
+      "updated_at": "2025-11-14T22:29:05.000000Z"
+    },
+    {
+      "id": 3,
+      "name": "Chef Carlos",
+      "specialty": "Pastry & Desserts",
+      "is_active": true,
+      "created_at": "2025-11-14T22:29:05.000000Z",
+      "updated_at": "2025-11-14T22:29:05.000000Z"
+    },
+    {
+      "id": 5,
+      "name": "Chef David",
+      "specialty": "Seafood",
+      "is_active": true,
+      "created_at": "2025-11-14T22:29:05.000000Z",
+      "updated_at": "2025-11-14T22:29:05.000000Z"
+    },
+    {
+      "id": 4,
+      "name": "Chef Maria",
+      "specialty": "Asian Fusion",
+      "is_active": true,
+      "created_at": "2025-11-14T22:29:05.000000Z",
+      "updated_at": "2025-11-14T22:29:05.000000Z"
+    }
+  ],
+  "stations": [
+    {
+      "id": 5,
+      "name": "Dessert",
+      "description": "Dessert station for cakes, pastries, and sweet items",
+      "is_active": true,
+      "created_at": "2025-11-14T22:29:06.000000Z",
+      "updated_at": "2025-11-14T22:29:06.000000Z"
+    },
+    {
+      "id": 2,
+      "name": "Fry",
+      "description": "Deep fryer station for wings, fries, and fried items",
+      "is_active": true,
+      "created_at": "2025-11-14T22:29:06.000000Z",
+      "updated_at": "2025-11-14T22:29:06.000000Z"
+    },
+    {
+      "id": 1,
+      "name": "Grill",
+      "description": "Main grill station for burgers, steaks, and grilled items",
+      "is_active": true,
+      "created_at": "2025-11-14T22:29:06.000000Z",
+      "updated_at": "2025-11-14T22:29:06.000000Z"
+    },
+    {
+      "id": 6,
+      "name": "Pasta",
+      "description": "Pasta station for all pasta dishes",
+      "is_active": true,
+      "created_at": "2025-11-14T22:29:06.000000Z",
+      "updated_at": "2025-11-14T22:29:06.000000Z"
+    },
+    {
+      "id": 4,
+      "name": "Pizza",
+      "description": "Pizza oven station for all pizza orders",
+      "is_active": true,
+      "created_at": "2025-11-14T22:29:06.000000Z",
+      "updated_at": "2025-11-14T22:29:06.000000Z"
+    },
+    {
+      "id": 3,
+      "name": "Salad",
+      "description": "Cold station for salads, appetizers, and cold prep",
+      "is_active": true,
+      "created_at": "2025-11-14T22:29:06.000000Z",
+      "updated_at": "2025-11-14T22:29:06.000000Z"
+    }
+  ],
+  "recipeCategories": [
+    "Coffee",
+    "Frappe",
+    "Dairy Drinks",
+    "Matcha Series",
+    "Soda Refreshers",
+    "Short Order",
+    "Silog",
+    "Pasta & Noodles",
+    "Pancakes",
+    "Lomi",
+    "Burger & Sandwiches",
+    "Finger Food",
+    "Extras",
+    "Add-Ons"
+  ],
+  "inventory": [],
+  "suppliers": [],
+  "purchases": [],
+  "waste": [],
+  "exportDate": "2025-11-15T01:18:53.115Z",
+  "version": "1.0"
+}
